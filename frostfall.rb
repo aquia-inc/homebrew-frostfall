@@ -5,21 +5,21 @@
 class Frostfall < Formula
   desc "Accessibility testing made easy"
   homepage "https://github.com/aquia-inc/frostfall"
-  version "1.12.3"
+  version "1.12.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.3/frostfall_Darwin_x86_64.tar.gz"
-      sha256 "5cfe2f825e9224b49b6ec8bfa9f20ef56a1f88b43113e49e621291b11300fa3a"
+      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.4/frostfall_Darwin_x86_64.tar.gz"
+      sha256 "d9ede8e7b13aae531bf70e6a1d378c9f767b59fb3c69aab8ffa86c0c1e571875"
 
       define_method(:install) do
         bin.install "frostfall"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.3/frostfall_Darwin_arm64.tar.gz"
-      sha256 "16c3a5141d235d38dec729d81dfc9e4bd5f1288a50553d34cb2f9e86ac6b4836"
+      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.4/frostfall_Darwin_arm64.tar.gz"
+      sha256 "2a3ff5101f9fb8660c220a5fa158069ac34ee246e09f1342ef2d1fb2610d794e"
 
       define_method(:install) do
         bin.install "frostfall"
@@ -29,15 +29,15 @@ class Frostfall < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.3/frostfall_Linux_x86_64.tar.gz"
-      sha256 "e1bd96d323934680461edb5ebb009553f3cc9d043014e252bedf38f07c7a4e3a"
+      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.4/frostfall_Linux_x86_64.tar.gz"
+      sha256 "356f3a10c45b7cfbb0811959b59ffd27f1311ab7170593e84c44a0532e136071"
       define_method(:install) do
         bin.install "frostfall"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.3/frostfall_Linux_arm64.tar.gz"
-      sha256 "3ba52c4881359e1a4c9cbbaed118f689880364339b54ab97a8f2e89d2ab54a33"
+      url "https://github.com/aquia-inc/frostfall/releases/download/v1.12.4/frostfall_Linux_arm64.tar.gz"
+      sha256 "589fb441f618a459a4ced4438109097b9afd489f5dfa3a944855554e105a41f6"
       define_method(:install) do
         bin.install "frostfall"
       end
